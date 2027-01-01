@@ -1,0 +1,11 @@
+# build output
+bin/
+obj/
+*.user
+.vs/
+
+# logs
+*.log
+
+# game DLLs (not ours to share)
+lib/**/*.dll
